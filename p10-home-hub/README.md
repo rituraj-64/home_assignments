@@ -89,4 +89,4 @@ Gas alerts additionally publish `GAS_DANGER` to `iitjammu/<yourname>/alert`.
 ## 9. OLED Pages
 Cycles every 5 s: (1) temperature + humidity, (2) gas + PIR + LDR, (3) relay states + uptime. During a gas alert all three are replaced by a full-screen `GAS ALERT!`.
 
-## Link from Wokwi: 
+## Link from Wokwi: https://wokwi.com/projects/470274480657325057
