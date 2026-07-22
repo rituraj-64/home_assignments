@@ -1,0 +1,23 @@
+# Arduino / PlatformIO build artifacts
+*.hex
+*.elf
+*.bin
+*.map
+*.o
+*.d
+build/
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Secrets — never commit Wi-Fi creds or MQTT keys
+config.h
+secrets.h
+credentials.h
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
