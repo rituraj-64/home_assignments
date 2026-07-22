@@ -50,3 +50,5 @@ The dashboard HTML is built in `buildHtmlPage()` — CSS is inlined so the page 
 
 ## 6. Reconnection Handling
 `loop()` checks Wi-Fi status every 30 s and re-issues `WiFi.begin()` if the link dropped. Initial connection has a 20 s timeout so a wrong password doesn't hang the boot forever — the sketch continues with sensors and OLED working.
+
+## Link from Wokwi: https://wokwi.com/projects/470261941591934977

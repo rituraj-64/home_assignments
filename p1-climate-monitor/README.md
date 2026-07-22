@@ -49,3 +49,5 @@ Live temperature + humidity display with a threshold alarm. Reads the DHT11 ever
 
 ## 5. Bonus Challenge — Implemented
 Session max/min temperature tracking. Page 2 of the OLED cycles in every 5 s showing the highest and lowest temperature seen since power-on, plus uptime.
+
+## Link from Wokwi: https://wokwi.com/projects/470261699773508609

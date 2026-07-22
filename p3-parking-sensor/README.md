@@ -45,3 +45,5 @@ Car-style reversing sensor. Beep rate rises and LED colour changes as an object 
 
 ## 5. Noise Handling
 Each measurement is the mean of 5 pings taken 10 ms apart. Single HC-SR04 readings scatter badly off soft or angled surfaces; averaging removes most of the jitter without a visible lag.
+
+## Link from Wokwi: https://wokwi.com/projects/470261814936523777

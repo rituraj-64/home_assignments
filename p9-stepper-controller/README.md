@@ -45,3 +45,5 @@ The pot-seek uses shortest-path logic: a target 350° away from 10° moves −20
 
 ## 6. How to Run
 Install Adafruit SSD1306 + GFX (`Stepper` ships with the IDE). Board **Arduino Uno**, Serial Monitor at **115200 baud**.
+
+## Link from Wokwi: https://wokwi.com/projects/470262021674840065

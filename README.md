@@ -1,6 +1,6 @@
 # IIT Jammu Summer School 2026 — IoT & Drones Home Assignments
 
-Submissions for the 9 home-assignment projects. Each project lives in its own folder with an Arduino sketch, a README, and media.
+Submissions for the 8 home-assignment projects. Each project lives in its own folder with an Arduino sketch, a README, and media.
 
 **Author:** Ritu Raj (25BEC079), SMVDU Katra
 
@@ -13,7 +13,6 @@ Submissions for the 9 home-assignment projects. Each project lives in its own fo
 | 3 | Ultrasonic Parking Assistant | [p3](p3-parking-sensor) | Uno | 10 | 🚧 | – |
 | 5 | Bluetooth Home Light Controller | [p5](p5-bt-light-control) | ESP32 | 10 | 🚧 | – |
 | 6 | Wi-Fi Weather Dashboard | [p6](p6-wifi-dashboard) | ESP32 | 15 | 🚧 | – |
-| 7 | Motion Security Camera | [p7](p7-security-cam) | ESP32-CAM | 15 | 🚧 | – |
 | 8 | Pressure & Altitude Logger | [p8](p8-pressure-logger) | ESP32 | 15 | 🚧 | – |
 | 9 | Stepper Motor Positioner | [p9](p9-stepper-controller) | Uno | 15 | 🚧 | – |
 | 10 | Full Home Automation Hub | [p10](p10-home-hub) | ESP32 | 20 | 🚧 | – |

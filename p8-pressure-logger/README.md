@@ -54,3 +54,5 @@ A falling barometer means an approaching low-pressure system; rising means high 
 
 ## 6. Sampling Configuration
 `setSampling()` uses the datasheet's weather-monitoring preset: 2× temperature oversampling, 16× pressure oversampling, IIR filter 16, 500 ms standby. Heavy filtering matters because door slams and HVAC produce pressure spikes far larger than the weather signal being tracked.
+
+## Link from Wokwi: https://wokwi.com/projects/470261986633525249

@@ -53,3 +53,5 @@ All patterns are `millis()`-driven, so sensing never pauses while the buzzer is 
 
 ## 6. Bonus Challenge — Implemented
 Silence button on D2. Pressing during an alert mutes the buzzer for 30 s while the LEDs stay live; the alarm re-arms automatically and re-sounds if the condition persists.
+
+## Link from Wokwi: https://wokwi.com/projects/470261761314439169

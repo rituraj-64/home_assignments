@@ -44,3 +44,5 @@ Every state-changing command also fires a 50 ms confirmation beep.
 
 ## 5. Auto-Off
 If no Bluetooth command and no button press arrives for 30 minutes, both relays switch off and `AUTO-OFF: 30 min idle timeout` is sent to the connected client. The timer resets on any command or manual press.
+
+## Link from Wokwi: https://wokwi.com/projects/470261894086196225
