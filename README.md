@@ -2,7 +2,7 @@
 
 Submissions for the 8 home-assignment projects. Each project lives in its own folder with an Arduino sketch, a README, and media.
 
-**Author:** Ritu Raj (25BEC079), SMVDU Katra
+**Author:** Ritu Raj (25BEC064), SMVDU Katra
 
 ## Projects
 
